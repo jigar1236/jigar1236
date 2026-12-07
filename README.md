@@ -57,19 +57,12 @@ cross-platform mobile apps and AI-powered solutions.
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jigar1236&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jigar1236&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jigar1236&theme=github_dark)
+
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jigar1236&theme=github_dark)
+
+![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jigar1236&theme=github_dark)
 
 ## 🔥 Contribution Streak
 
-<p align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=jigar1236&theme=github-dark-blue&hide_border=true" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jigar1236&theme=github-dark&hide_border=true&area=true" />
-</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=jigar1236&theme=dark&hide_border=true)
